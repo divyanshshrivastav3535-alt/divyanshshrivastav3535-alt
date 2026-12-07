@@ -78,6 +78,14 @@ Status: In Development
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshshrivastav3535-alt&layout=compact&theme=tokyonight)
 
+## 🏆 LeetCode Statistics
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/DivyanshShrivastav_1096?theme=dark&font=Karma&ext=heatmap)](https://leetcode.com/u/DivyanshShrivastav_1096/)
+
+## 💚 GeeksforGeeks Statistics
+
+[![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/divyanshshri2007?theme=dark)](https://www.geeksforgeeks.org/profile/divyanshshri2007)
+
 ---
 
 ## 🌐 Connect With Me
@@ -85,6 +93,10 @@ Status: In Development
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-shrivastav-446496340)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/divyanshshrivastav3535-alt)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/DivyanshShrivastav_1096/)
+
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/divyanshshri2007)
 
 ---
 
